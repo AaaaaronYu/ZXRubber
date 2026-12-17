@@ -1,0 +1,29 @@
+[hidden]{display:none!important}
+.faq{border-top:1px solid #d5e1ef}
+.faq h3{margin:0}
+.faq button{position:relative;display:block;width:100%;text-align:left;border:0;color:inherit;font:inherit;font-weight:bold;background:white;cursor:pointer;padding:24px 40px 24px 0}
+.faq button:after{content:"+";position:absolute;right:8px;top:19px;font-size:26px;color:#165ad1}
+.faq button[aria-expanded=true]:after{content:"−"}
+.faq button:hover,.faq button[aria-expanded=true]{color:#175aca}
+.faq p{max-width:850px;margin-bottom:25px}
+.location.wrap{display:flex;align-items:center;justify-content:space-between;border-top:1px solid #dae3ed}
+.location>a{width:56%}
+.location img{width:100%;display:block}
+.location>div{width:39%}
+@media(max-width:700px){.location.wrap{display:block}.location>a,.location>div{display:block;width:100%}.location>div{margin-top:24px}.faq button{font-size:17px}.tel{font-size:23px}}
+.consult{position:fixed;right:26px;bottom:24px;z-index:1000}
+.consult button{font-family:inherit;cursor:pointer;border:0;padding:0}
+.consult-toggle{display:block;width:76px;height:76px;border-radius:50%;background:#155bd4;color:white;font-weight:bold;font-size:16px;line-height:1.35;box-shadow:0 5px 18px rgba(9,51,113,.28)}
+.consult-toggle:hover,.consult-toggle[aria-expanded=true]{background:#103d88}
+#consult-panel{position:absolute;right:0;bottom:89px;width:292px;max-width:92vw;background:white;border:1px solid #d1deef;padding:17px 18px 10px;border-radius:12px;box-shadow:0 10px 38px rgba(8,35,70,.19);max-height:65vh;overflow:auto}
+#consult-panel strong{display:block;font-size:18px;padding-bottom:10px}
+#consult-panel a{display:block;font-size:15px;padding:10px 0;border-top:1px solid #e1eaf6;word-wrap:break-word}
+.consult-close{float:right;width:32px;height:32px;background:transparent;color:#284b72;font-size:24px;line-height:1}
+footer{padding-bottom:104px}
+@media(max-width:700px){
+  .consult{right:12px;bottom:14px}
+  .consult-toggle{width:62px;height:62px;font-size:14px}
+  #consult-panel{bottom:74px}
+  footer{padding-bottom:88px}
+}
+@media print{.consult{display:none}}

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 320">
+<rect width="670" height="320" fill="#edf3fa"/>
+<g fill="none" stroke="#fff" stroke-width="12"><path d="M0 130L670 8M0 213L670 90M120 0L170 320M245 0L295 320M510 0L560 320M0 310L670 174"/><path d="M0 80L530 320" stroke="#c8d8e8" stroke-width="21"/></g>
+<path d="M469 275Q393 224 361 236L155 278L131 121L400 71L409 119" fill="none" stroke="#1861cb" stroke-linejoin="round" stroke-width="7"/>
+<circle cx="469" cy="275" r="8" fill="#16477d"/>
+<path d="M409 120Q373 79 409 77Q445 79 409 120" fill="#cd362f"/><circle cx="409" cy="93" r="6" fill="white"/>
+<g font-family="Microsoft YaHei,sans-serif" font-size="19" fill="#102e53"><text x="21" y="32">来厂路线示意</text><text x="446" y="115" font-weight="bold">中橡胶业</text><text x="484" y="282">泰兴北出口</text><text x="66" y="200">S504</text><text x="185" y="150">泰兴市城北工业园</text><text x="305" y="208">G2</text></g></svg>
