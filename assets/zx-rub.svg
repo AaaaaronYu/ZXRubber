@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="126" viewBox="0 0 360 126" role="img" aria-labelledby="title">
+  <title id="title">ZX Rub — From China, For the World</title>
+  <g fill="#192f5b" fill-rule="evenodd" transform="translate(10 6) scale(.95 1)">
+    <path d="M0 0H66V15L29 60H66V78H0V63L37 18H0Z"/>
+    <path d="M69 0H94L107 23L120 0H145L120 38L146 78H120L107 54L93 78H68L94 38Z"/>
+    <path d="M164 0H199C220 0 230 10 230 26Q230 43 215 49L234 78H208L193 53H186V78H164ZM186 17V36H198Q208 36 208 26Q208 17 198 17Z"/>
+    <path d="M236 21H256V54Q256 63 263 63Q272 63 272 52V21H292V78H273V71Q267 80 255 80Q236 80 236 58Z" transform="translate(-1)"/>
+    <path d="M298 0H318V26Q324 19 334 19C365 19 365 80 334 80Q323 80 317 72V78H298ZM317 50Q317 64 327 64Q337 64 337 50Q337 35 327 35Q317 35 317 50Z"/>
+  </g>
+  <path stroke="#b3282d" stroke-width="2.5" d="M10 109H29M331 109H350"/>
+  <text x="180" y="116" fill="#b3282d" font-family="Arial, sans-serif" font-size="22" font-weight="700" text-anchor="middle" textLength="287" lengthAdjust="spacingAndGlyphs">From China, For the World</text>
+</svg>

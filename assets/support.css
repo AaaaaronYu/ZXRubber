@@ -27,3 +27,4 @@ footer{padding-bottom:104px}
   footer{padding-bottom:88px}
 }
 @media print{.consult{display:none}}
+main .faq{border:0}
