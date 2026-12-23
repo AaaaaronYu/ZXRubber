@@ -1,0 +1,28 @@
+/* Shared navigation dimensions for every page and language. */
+body header.site-header.wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:100px;padding:12px 0;text-align:left}
+body header.site-header .brand{display:flex;align-items:center;gap:12px;flex-shrink:0;white-space:normal}
+body header.site-header .brand img{display:block;width:82px;height:66px;margin:0;object-fit:contain}
+body header.site-header .brand img+img{width:168px;height:66px;margin:0;object-fit:contain}
+body header.site-header .brand span{display:none}
+body header.site-header nav{display:grid;grid-template-columns:repeat(5,104px) 132px 40px;align-items:center;justify-content:end;gap:8px;padding:0;margin:0;position:relative}
+body header.site-header nav>a{box-sizing:border-box;display:flex;align-items:center;justify-content:center;width:100%;height:56px;min-height:56px;margin:0;padding:6px 8px;font-size:15px;font-weight:500;line-height:20px;text-align:center;white-space:normal;overflow-wrap:anywhere;border-bottom:3px solid transparent}
+body header.site-header nav>a[aria-current]{border-bottom-color:var(--zx-green);color:var(--zx-blue)}
+body header.site-header nav>a.nav-contact,body header.site-header nav>a.nav-contact[aria-current]{width:100%;min-width:0;padding:6px 12px;border:0;border-radius:28px;background:var(--zx-blue);color:white}
+body header.site-header nav>a.nav-contact:hover,body header.site-header nav>a.nav-contact:focus-visible{background:#0055aa;color:white}
+body header.site-header .language-picker{position:relative;top:auto;right:auto;display:block;align-self:center;width:40px;height:40px;margin:0;flex-shrink:0}
+body header.site-header .language-toggle{width:40px;height:40px}
+@media(max-width:1180px){
+ body header.site-header.wrap{display:flex;flex-direction:column;gap:14px;padding:16px 0;text-align:center}
+ body header.site-header nav{justify-content:center}
+}
+@media(max-width:900px){
+ body header.site-header nav{width:100%;grid-template-columns:repeat(3,minmax(0,1fr)) 40px}
+ body header.site-header .language-picker{grid-column:4;grid-row:1/3}
+}
+@media(max-width:650px){
+ body header.site-header .brand img{width:70px;height:58px}
+ body header.site-header .brand img+img{width:148px;height:58px}
+ body header.site-header nav{grid-template-columns:repeat(2,minmax(0,1fr)) 40px}
+ body header.site-header nav>a{font-size:14px;height:56px;min-height:56px}
+ body header.site-header .language-picker{grid-column:3;grid-row:1/4}
+}
