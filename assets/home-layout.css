@@ -1,0 +1,75 @@
+/* One homepage layout for all six languages, at matching viewport widths. */
+body.home-page{--home-title-size:clamp(38px,4.5vw,64px);--home-button-width:220px}
+.home-page header.wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;min-height:100px;text-align:left}
+.home-page header .brand{display:flex;align-items:center;gap:12px;flex-shrink:0;white-space:normal}
+.home-page header .brand img{display:block;width:82px;height:66px;margin:0;object-fit:contain}
+.home-page header .brand img+img{width:168px;height:66px;margin:0;object-fit:contain}
+.home-page header .brand span{display:none}
+.home-page header nav{display:flex;align-items:center;justify-content:flex-end;gap:8px;padding:0;margin:0;flex-wrap:wrap}
+.home-page header nav>a{display:inline-flex;align-items:center;justify-content:center;width:auto;min-height:44px;padding:8px 10px;margin:0;font-size:15px;line-height:1.5;text-align:center}
+.home-page header nav>.nav-contact{min-width:132px;border-radius:24px;padding:10px 18px;margin:0}
+.home-page .language-picker{position:relative;top:auto;right:auto;width:40px;height:40px;margin:0 0 0 6px;flex-shrink:0}
+.home-page .hero{min-height:680px;display:flex;align-items:center;padding:64px 0;background-size:cover,auto 100%;background-position:center,right center}
+.home-page .hero>.wrap{display:grid;grid-template-columns:var(--home-button-width) var(--home-button-width);column-gap:16px;align-content:center}
+.home-page .hero .label,.home-page .hero h1,.home-page .hero p{grid-column:1/-1;width:min(790px,88vw);max-width:none}
+.home-page .hero .label{font-size:12px;line-height:1.5;letter-spacing:2px;margin-bottom:24px}
+.home-page .hero h1{font-size:var(--home-title-size);line-height:1.2;letter-spacing:-.035em;min-height:3.6em;margin:0 0 24px;overflow-wrap:break-word}
+.home-page .hero p{font-size:19px;line-height:1.8;width:min(650px,88vw);min-height:5.4em;margin:0 0 28px}
+.home-page .hero .btn,.home-page .hero .secondary{box-sizing:border-box;width:100%;min-height:56px;margin:0;padding:12px 20px;font-size:16px;line-height:1.5;border-radius:28px;white-space:normal}
+.home-page main h2{font-size:clamp(27px,2.7vw,38px);line-height:1.35}
+.home-page main h3{font-size:24px;line-height:1.4}
+.home-page .surub-overview{display:flex;align-items:center;gap:36px;padding:30px;margin:24px 0}
+.home-page .surub-overview>img{width:150px;height:110px;object-fit:contain;flex-shrink:0;margin:0}
+.home-page .surub-overview>div{flex:1;min-width:0}
+.home-page .surub-overview p{font-size:17px;line-height:1.85;min-height:5.55em;margin:0 0 12px}
+.home-page .surub-overview .btn{min-width:220px;min-height:52px;margin-top:8px;font-size:16px;line-height:1.5}
+.home-page .surub-categories{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:0}
+.home-page .surub-categories .pcard{width:auto;margin:0;padding:16px 16px 24px;font-size:18px;line-height:1.55;min-width:0}
+.home-page .surub-categories .pcard span{aspect-ratio:4/3;padding:0;margin-bottom:16px}
+.home-page .surub-categories .pcard img{width:100%;height:100%;object-fit:contain;padding:14px}
+.home-page .about-band .split>img{width:47%;aspect-ratio:16/9;object-fit:cover}
+.home-page .about-band .split>div{width:47%}
+.home-page .about-band p{font-size:17px;line-height:1.85;min-height:5.55em}
+.home-page .foot-columns>div{width:28%;padding-right:12px;margin-top:0;margin-bottom:0}
+.home-page .foot-columns>div:last-child{width:44%}
+.home-page .consult-toggle{width:76px;height:76px;font-size:16px;line-height:1.35}
+@media(max-width:1180px){
+ .home-page header.wrap{display:block;text-align:center;padding:16px 0}
+ .home-page header .brand{justify-content:center}
+ .home-page header nav{justify-content:center;margin-top:14px}
+}
+@media(max-width:900px){
+ body.home-page{--home-title-size:clamp(36px,5.6vw,52px)}
+ .home-page .hero{min-height:650px;padding:48px 0}
+ .home-page .hero p{font-size:17px}
+ .home-page .about-band .split>img{width:100%;margin-bottom:24px}
+ .home-page .about-band .split>div{width:100%}
+}
+@media(max-width:750px){
+ .home-page .foot-columns>div{width:50%;margin-bottom:12px}
+ .home-page .foot-columns>div:last-child{width:100%;margin-top:20px}
+}
+@media(max-width:650px){
+ body.home-page{--home-title-size:36px;--home-button-width:minmax(0,1fr)}
+ .home-page header .brand img{width:70px;height:58px}
+ .home-page header .brand img+img{width:148px;height:58px}
+ .home-page header nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr)) 40px;gap:8px;position:relative}
+ .home-page header nav>a{width:auto;margin:0;min-height:46px;font-size:14px;padding:8px 6px}
+ .home-page header nav>.nav-contact{min-width:0;padding:8px 6px}
+ .home-page .language-picker{grid-column:3;grid-row:1/4;align-self:center;margin:0}
+ .home-page .hero{display:block;min-height:0;padding:58vw 0 40px;background-size:100% 55vw,auto 53vw;background-position:top center,center top}
+ .home-page .hero>.wrap{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
+ .home-page .hero h1,.home-page .hero p,.home-page .hero .label{width:100%;max-width:100%}
+ .home-page .hero h1{min-height:0;font-size:36px;line-height:1.2}
+ .home-page .hero p{font-size:16px;min-height:0;line-height:1.8;margin-bottom:24px}
+ .home-page .hero .btn,.home-page .hero .secondary{font-size:15px;padding:10px 12px;min-height:62px;margin:0}
+ .home-page main h2{font-size:27px}
+ .home-page main h3{font-size:24px}
+ .home-page .surub-overview{display:block;padding:24px}
+ .home-page .surub-overview>img{width:120px;height:90px;margin-bottom:18px}
+ .home-page .surub-overview p,.home-page .about-band p{font-size:16px;min-height:0;line-height:1.85}
+ .home-page .surub-overview .btn{width:100%;min-width:0;min-height:56px}
+ .home-page .surub-categories{grid-template-columns:1fr;gap:20px}
+ .home-page .surub-categories .pcard{width:100%;max-width:450px;margin:auto;font-size:18px}
+ .home-page .consult-toggle{width:62px;height:62px;font-size:14px;line-height:1.35}
+}
