@@ -7,7 +7,7 @@ header.wrap{min-height:100px}
 header{border-bottom:1px solid var(--zx-line)}
 header nav a{font-weight:500}
 header nav a[aria-current]{border-bottom-color:var(--zx-green);color:var(--zx-blue)}
-header nav a.nav-contact,header nav a.nav-contact[aria-current]{background:var(--zx-blue);color:#fff;border:0;border-radius:24px;padding:10px 19px;margin-left:23px;line-height:1.5}
+header nav .nav-contact{background:var(--zx-blue);color:#fff;border:0;border-radius:24px;padding:10px 19px;margin-left:23px;line-height:1.5}
 header nav .nav-contact:hover,header nav .nav-contact:focus-visible{background:#0055aa;color:white}
 h1,h2,h3,h4{letter-spacing:-.025em}
 main h2{font-size:clamp(27px,2.7vw,38px);line-height:1.35}
