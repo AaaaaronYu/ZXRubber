@@ -3,12 +3,25 @@
   var codes=['zh','ja','en','de','vi','hi'];
   var names=['简体中文','日本語','English','Deutsch','Tiếng Việt','हिन्दी'];
   var match=location.search.match(/[?&]lang=(zh|ja|en|de|vi|hi)(&|$)/);
-  var lang=match?match[1]:'zh', key='zx-language';
+  var lang=match?match[1]:null, key='zx-language';
   try {
     if(match) localStorage.setItem(key,lang);
-    else lang=localStorage.getItem(key)||lang;
+    else {
+      var saved=localStorage.getItem(key);
+      if(codes.indexOf(saved)>=0)lang=saved;
+    }
   }catch(e){}
-  if(codes.indexOf(lang)<0) lang='zh';
+  if(!lang){
+    var preferences=[];
+    if(typeof navigator!=='undefined'){
+      preferences=navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language||''];
+    }
+    for(var preference=0;preference<preferences.length;preference++){
+      var base=String(preferences[preference]).toLowerCase().split(/[-_]/)[0];
+      if(codes.indexOf(base)>=0){lang=base;break;}
+    }
+  }
+  if(!lang)lang='en';
   var index=codes.indexOf(lang)-1, dict=window.zxTranslations||{};
   function translate(value){
     if(index<0) return value;

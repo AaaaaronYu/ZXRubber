@@ -51,6 +51,14 @@ main a:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
 .specview dd{font-size:17px;line-height:1.8}
 .specview a[href*="contact.html"]{display:inline-flex;align-items:center;justify-content:center;border-radius:26px;background:var(--zx-blue);color:white;padding:11px 22px;min-height:46px;font-weight:600}
 .specview a[href*="contact.html"]:hover{background:#0055aa;text-decoration:none}
+.catalog-download{display:flex;align-items:center;justify-content:space-between;gap:28px;margin:0 0 42px;padding:28px 32px;transition:transform .23s ease,box-shadow .23s ease}
+.catalog-download:hover,.catalog-download:focus-within{transform:translateY(-5px);box-shadow:0 12px 28px rgba(14,34,64,.12)}
+.catalog-download .btn{transition:transform .23s ease,box-shadow .23s ease,background-color .23s ease}
+.catalog-download .btn:hover,.catalog-download .btn:focus-visible{transform:translateY(-2px);box-shadow:0 8px 18px rgba(0,102,204,.2)}
+.catalog-download h2{margin:0 0 8px;font-size:clamp(24px,2.4vw,32px)}
+.catalog-download p{margin:0;max-width:690px;line-height:1.75}
+.catalog-download .btn{flex:none;text-align:center}
+@media(max-width:700px){.catalog-download{align-items:flex-start;flex-direction:column;gap:18px;padding:24px}.catalog-download .btn{width:100%;box-sizing:border-box}}
 @media(max-width:1180px){header nav .nav-contact{margin-left:16px}}
 @media(max-width:900px){header nav .nav-contact{width:auto;margin:6px 0 6px 12px}.hero{background-size:cover,auto 100%}.hero h1,.localized .hero h1{font-size:clamp(36px,5.6vw,52px)}.hero p{max-width:65%;font-size:17px}.showcase .brand-introduction{padding:28px}.showcase .brand-introduction p{font-size:17px}.pcard img{padding:10px}}
 @media(max-width:650px){
@@ -61,4 +69,4 @@ main a:focus-visible{outline:3px solid #0071e3;outline-offset:4px}
  main h2{font-size:27px}.banner h1{font-size:32px}.showcase .brand-introduction{padding:26px 22px;gap:18px}.showcase .brand-introduction p{font-size:16px}
  .pcard span,.samples .pcard span{margin-bottom:10px}.pcard img{padding:6px}.production-scene-copy h4{font-size:21px}.specview dd{font-size:16px}
 }
-@media(prefers-reduced-motion:reduce){.hero .btn,.hero .secondary,.pcard{transition:none;transform:none!important}}
+@media(prefers-reduced-motion:reduce){.hero .btn,.hero .secondary,.pcard,.catalog-download,.catalog-download .btn{transition:none;transform:none!important}}
